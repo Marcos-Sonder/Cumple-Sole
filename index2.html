@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Feliz Cumpleaños Sole! 💜</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Contenedor de mariposas -->
+  <div id="butterflies-container"></div>
+
+  <!-- Audio de fondo directo -->
+  <audio id="bg-music" autoplay loop>
+    <source src="assets/audio/musica1.mpeg" type="audio/mpeg">
+  </audio>
+
+  <!-- Botón circular de bocina con gráfico SVG nítido -->
+  <button id="music-toggle" class="speaker-btn" title="Pausar o reanudar música">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+  </button>
+
+  <!-- Pantalla 2 -->
+  <section id="screen-2" class="screen active">
+    
+    <!-- Apartado de la Carta -->
+    <div class="glass-card letter-section">
+      <h2 class="glow-text">¡Feliz Cumpleaños! 💜🦋</h2>
+      <p class="letter-text">
+        En este día tan especial quiero desearte toda la felicidad del mundo. 
+        Gracias por cada momento compartido, por tu alegría y por ser una persona increíble. 
+        Espero que este nuevo año de vida esté lleno de metas cumplidas, magia y momentos inolvidables.
+        Siempre estoy pidiendo a Dios que te cuide, en realidad a todos... jmjmjm talvez no sea el mejor amigo o la mejor persona, puedes contar conmigo.
+        Esta es una nueva etapa en tu vida, talvez nuestros caminos se separen o talvez no, es un misterio del universo, nos toca disfrutar lo que tenemos espero que el año que viene podamos seguir hablando me gusta tu compañia sabes ...jmjmmjm.
+        Espero este pequeño detalle te haya gustado, tambien sirve de recordatorio que eres una persona increible nunca dudes eso... almenos yo creo en ti jmjmjm.
+        Y como siempre lo digo jejeje Probervios 4:23 siempre tenlo en cuenta...
+    </div>
+
+    <!-- Apartado del Video (inicia estático y sin recortes) -->
+    <div class="video-section">
+      <h3 class="subtitle">Un video dramatico XD✨</h3>
+      <div class="video-card">
+        <video id="memory-video" loop playsinline preload="metadata">
+          <source src="assets/video/video1.mp4" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
+        <button id="video-toggle" class="control-btn">▶️ Reproducir video</button>
+      </div>
+    </div>
+
+    <!-- Apartado del Pastel Interactivo -->
+    <div class="cake-section">
+      <h3 class="subtitle">Pide un deseo y haz clic en las velitas para apagarlas 🎂</h3>
+      
+      <div class="cake">
+        <div class="candles">
+          <div class="candle" onclick="blowCandle(this)"><div class="flame"></div></div>
+          <div class="candle" onclick="blowCandle(this)"><div class="flame"></div></div>
+          <div class="candle" onclick="blowCandle(this)"><div class="flame"></div></div>
+        </div>
+        <div class="icing"></div>
+        <div class="layer layer-top"></div>
+        <div class="layer layer-bottom"></div>
+        <div class="plate"></div>
+      </div>
+
+      <!-- Mensaje oculto que baja al apagar todas las velas -->
+      <div id="final-wish" class="final-wish">
+        <h2>🎉 ¡Deseo enviado al universo! 🎉</h2>
+        <p>Que todos tus sueños se hagan realidad hoy y siempre. ¡Te quiero mucho!</p>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
